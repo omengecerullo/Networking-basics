@@ -78,25 +78,34 @@ Welcome to my introduction to networking documentation! This repository tracks m
 **Activity highlights**
   > Connected to ISP via coaxial cable from cable splitter to cable modem
 <img width="689" height="173" alt="image" src="https://github.com/user-attachments/assets/0b54c437-290c-45a5-a8be-f590f282f907" />
+
   > Connected the cable modem to the router, then connected the Office and bedroom Pc's via ethernet to the router.
 <img width="1290" height="459" alt="image" src="https://github.com/user-attachments/assets/2d0e63b9-a499-4b61-bcaf-364b24bf59f3" />
+
   > Configured DHCP on the Office PC
 <img width="830" height="203" alt="image" src="https://github.com/user-attachments/assets/5cd4f4f5-fcf5-443d-8fed-83ae2c1185c6" />
+
   > Logged in to the router admin panel and did the following;
    + Set limit for maximum users to 10 (had to reconnect after this)
 <img width="693" height="539" alt="image" src="https://github.com/user-attachments/assets/a8f121ba-1a2a-4c26-9307-0e200465b049" />
+
    + Changed the deafult admin password
 <img width="800" height="519" alt="image" src="https://github.com/user-attachments/assets/2ec641ce-f9bf-4a0b-8bdb-ea8eab4f3826" />
+
    + Configured a wireless LAN
 <img width="802" height="535" alt="image" src="https://github.com/user-attachments/assets/5f64009c-e174-41d5-856a-bcffc26efd41" />
 <img width="856" height="663" alt="image" src="https://github.com/user-attachments/assets/7974c1f9-b358-4dd8-8890-34238691c394" />
+
    + Connected laptop to the wireless network and tested it.
 <img width="677" height="484" alt="image" src="https://github.com/user-attachments/assets/0ba1c818-23b8-434f-845c-7b9e141abc42" />
+
    + Tested the office PC for connectivity
 <img width="872" height="706" alt="image" src="https://github.com/user-attachments/assets/f2e8611c-1e9a-46fe-942d-a172b21baf39" />
+
    + Configured the bedroom PC and tested for connectivity
 <img width="861" height="681" alt="image" src="https://github.com/user-attachments/assets/c0cb12ae-a07d-49b0-9fe6-190c162b5bf1" />
 <img width="869" height="710" alt="image" src="https://github.com/user-attachments/assets/56d58925-2a14-4161-a99a-2e15b2905350" />
+
 > Completed the activity successfully
 <img width="647" height="476" alt="image" src="https://github.com/user-attachments/assets/ba86c90c-0c04-4836-8583-50bbab1c2cfb" />
 <img width="617" height="534" alt="image" src="https://github.com/user-attachments/assets/56e2fdd3-8964-4d06-b72f-fbd311cce590" />
@@ -215,7 +224,7 @@ Welcome to my introduction to networking documentation! This repository tracks m
 
 ## 📝 Journal
 [June 30 26/July 1 26]: Today has been nerve-wrecking. Had to learn Git and Github so I can better document my process, study the course material, and polish the draft. Honestly didn't have any idea of what I'm doing but one thing I believe is consistency beats perfection. With this, I'll see how better I get as days go by. Feeling fulfilled. Time to rest.
-[July 2 26]: Practical day. My favorite. I've learned how to set up a home network and it was fun. Made mistakes had had to redo twice but this helped me grasp the concepts more. Looking foward to translating the same on my physical network. I'm starting to feel more like an IT Guy 😅. Time to rest.
+[July 2 26]: Practical day. My favorite. I've learned how to set up a home network and it was fun. Made mistakes had had to redo twice but this helped me grasp the concepts more. Looking foward to translating the same on my physical network. Did my assessment and passed! That's a milestone. We continue. I'm starting to feel more like an IT Guy 😅. Time to rest.
 
 ---
 
