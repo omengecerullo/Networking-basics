@@ -109,25 +109,32 @@ Welcome to my introduction to networking documentation! This repository tracks m
 > Completed the activity successfully
 <img width="647" height="476" alt="image" src="https://github.com/user-attachments/assets/ba86c90c-0c04-4836-8583-50bbab1c2cfb" />
 <img width="617" height="534" alt="image" src="https://github.com/user-attachments/assets/56e2fdd3-8964-4d06-b72f-fbd311cce590" />
+
 **Bonus activity**
  > Added a tablet and phone. These two devices connected automatically. was hoping to set them up manually
 <img width="865" height="678" alt="image" src="https://github.com/user-attachments/assets/3e8f90e4-ac3b-451b-9219-584d96f12a83" />
 <img width="870" height="712" alt="image" src="https://github.com/user-attachments/assets/eaa6ca60-df92-40a3-9f92-a518938049a9" />
 **Status:** Completed 🎊
 
-### 🔄 Currently Learning
 #### Module 5. Communication Principles
 - Topics covered are:
   * Communication protocols
   * Communication standards
   * Network communication models
-**Status** In Progress...
+**Key Takeaways**
+ > When communicating, method of communication, language, need to be established followed by a confirmation
+> Networking protocols define many aspects of communication over the LAN such as messgae format, message size, timing, encoding, encapsulation, and message patterns
+> TCP ensures reliability
+>Got to understand each layer of the OSI and TCP/IP model and how the two relate
+**Status:** Completed 🎊
 
-### 📋 Modules to Cover
-
+### 🔄 Currently Learning
 #### Module 6. Network Media
 - Topics covered are:
   * Network media types
+**Status** In Progress...
+
+### 📋 Modules to Cover
 
 #### Module 7. The Access Layer
 - Topics covered are:
@@ -225,7 +232,7 @@ Welcome to my introduction to networking documentation! This repository tracks m
 ## 📝 Journal
 [June 30 26/July 1 26]: Today has been nerve-wrecking. Had to learn Git and Github so I can better document my process, study the course material, and polish the draft. Honestly didn't have any idea of what I'm doing but one thing I believe is consistency beats perfection. With this, I'll see how better I get as days go by. Feeling fulfilled. Time to rest.
 [July 2 26]: Practical day. My favorite. I've learned how to set up a home network and it was fun. Made mistakes had had to redo twice but this helped me grasp the concepts more. Looking foward to translating the same on my physical network. Did my assessment and passed! That's a milestone. We continue. I'm starting to feel more like an IT Guy 😅. Time to rest.
+[July 2 26]: Back to theory. Well, I can't quite say I have everything crammed but I ow have a better understanding and clearer picture of protocols and how they govern how devices communicate. I love the delivery method of the course as it breaks down things to what most people can already relate with hence making it easier to grasp. The day is done.
+
 
 ---
-
-**Last Updated:** July 1, 2026
