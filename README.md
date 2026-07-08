@@ -123,23 +123,31 @@ Welcome to my introduction to networking documentation! This repository tracks m
   * Network communication models
 **Key Takeaways**
  > When communicating, method of communication, language, need to be established followed by a confirmation
-> Networking protocols define many aspects of communication over the LAN such as messgae format, message size, timing, encoding, encapsulation, and message patterns
-> TCP ensures reliability
->Got to understand each layer of the OSI and TCP/IP model and how the two relate
+ > Networking protocols define many aspects of communication over the LAN such as messgae format, message size, timing, encoding, encapsulation, and message patterns
+ > TCP ensures reliability
+ > Got to understand each layer of the OSI and TCP/IP model and how the two relate
 **Status:** Completed 🎊
 
-### 🔄 Currently Learning
 #### Module 6. Network Media
 - Topics covered are:
   * Network media types
-**Status** In Progress...
+**Key Takeaways**
+ > The four main criteria for choosing media is:
+  * Maximum distance that the media can successfully carry a signal
+  * Environment in which the media will be installed
+  * Amount of data and at what speed it must be transmitted
+  * Cost of the media and installation
+ > 
+**Status:** Completed 🎊
 
-### 📋 Modules to Cover
-
+### 🔄 Currently Learning
 #### Module 7. The Access Layer
 - Topics covered are:
   * Encapsulation in the ethernet frame
   * The access layer
+**Status** In Progress...
+
+### 📋 Modules to Cover
 
 #### Module 8. The Internet Protocol
 - Topics covered are:
@@ -213,8 +221,8 @@ Welcome to my introduction to networking documentation! This repository tracks m
 - Explain network types, components, and connections.✅
 - Configure mobile devices for wireless access.✅
 - Configure an integrated wireless router and wireless client to connect securely to the internet.✅
-- Explain the importance of standards and protocols in network communications.
-- Describe common network media.
+- Explain the importance of standards and protocols in network communications.✅
+- Describe common network media.✅
 - Explain how communication occurs on Ethernet networks.
 - Explain the features of an IP address.
 - Explain how IPv4 addresses are used in network communication and segmentation.
@@ -231,8 +239,11 @@ Welcome to my introduction to networking documentation! This repository tracks m
 
 ## 📝 Journal
 [June 30 26/July 1 26]: Today has been nerve-wrecking. Had to learn Git and Github so I can better document my process, study the course material, and polish the draft. Honestly didn't have any idea of what I'm doing but one thing I believe is consistency beats perfection. With this, I'll see how better I get as days go by. Feeling fulfilled. Time to rest.
+
 [July 2 26]: Practical day. My favorite. I've learned how to set up a home network and it was fun. Made mistakes had had to redo twice but this helped me grasp the concepts more. Looking foward to translating the same on my physical network. Did my assessment and passed! That's a milestone. We continue. I'm starting to feel more like an IT Guy 😅. Time to rest.
+
 [July 2 26]: Back to theory. Well, I can't quite say I have everything crammed but I ow have a better understanding and clearer picture of protocols and how they govern how devices communicate. I love the delivery method of the course as it breaks down things to what most people can already relate with hence making it easier to grasp. The day is done.
 
+[July 2 26]: Continued with theory and got to understand common media types and factors to consider while choosing media. That's all for today.
 
 ---
