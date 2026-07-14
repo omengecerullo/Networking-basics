@@ -137,23 +137,27 @@ Welcome to my introduction to networking documentation! This repository tracks m
   * Environment in which the media will be installed
   * Amount of data and at what speed it must be transmitted
   * Cost of the media and installation
- > 
 **Status:** Completed 🎊
 
-### 🔄 Currently Learning
 #### Module 7. The Access Layer
 - Topics covered are:
   * Encapsulation in the ethernet frame
   * The access layer
-**Status** In Progress...
-
-### 📋 Modules to Cover
-
+**Key Takeaways**
+ > Encapsulation is placing one message format inside another message format.
+ > Each computer message is encapsulated in a specific format called a 'frame'
+ > Ethernet switches operate on layer two of OSI
+ > A Switch builds the MAC address table by examining the source MAC address of each frame that is sent between hosts
+**Status:** Completed 🎊
+  
+### 🔄 Currently Learning
 #### Module 8. The Internet Protocol
 - Topics covered are:
   * Purpose of IPv4 address
   * The IPv4 address structure
+**Status** In Progress...
 
+### 📋 Modules to Cover
 #### Module 9. IPv4 and Network Segmentation
 - Topics covered are:
   * IPv4 Unicast, Broadcast, and Multicast
@@ -244,6 +248,7 @@ Welcome to my introduction to networking documentation! This repository tracks m
 
 [July 2 26]: Back to theory. Well, I can't quite say I have everything crammed but I ow have a better understanding and clearer picture of protocols and how they govern how devices communicate. I love the delivery method of the course as it breaks down things to what most people can already relate with hence making it easier to grasp. The day is done.
 
-[July 2 26]: Continued with theory and got to understand common media types and factors to consider while choosing media. That's all for today.
+[July 10 26]: Continued with theory and got to understand common media types and factors to consider while choosing media. That's all for today.
 
+[July 14 26]: Finished the module but didn't pass the exam. Shows an area that I need to put in more energy. Next task is to redo this module and build up my understanding of it.
 ---
