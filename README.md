@@ -251,4 +251,6 @@ Welcome to my introduction to networking documentation! This repository tracks m
 [July 10 26]: Continued with theory and got to understand common media types and factors to consider while choosing media. That's all for today.
 
 [July 14 26]: Finished the module but didn't pass the exam. Shows an area that I need to put in more energy. Next task is to redo this module and build up my understanding of it.
+
+[July 21 26]: Re-did module 7 and passed the module exam together with the Network access checkpoint exam. Really struggled with the module and will have to keep reading to better grasp it. Also realized work is taking so much of my time and energy hence need for better study, work, and rest balance.
 ---
