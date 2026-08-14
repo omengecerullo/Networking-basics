@@ -149,20 +149,32 @@ Welcome to my introduction to networking documentation! This repository tracks m
  > Ethernet switches operate on layer two of OSI
  > A Switch builds the MAC address table by examining the source MAC address of each frame that is sent between hosts
 **Status:** Completed 🎊
-  
-### 🔄 Currently Learning
+
 #### Module 8. The Internet Protocol
 - Topics covered are:
   * Purpose of IPv4 address
   * The IPv4 address structure
-**Status** In Progress...
+**Activity highlights**
+ > Got to observe how packets are sent across the internet
+ > Used ping to verify connectivity
+<img width="1480" height="769" alt="image" src="https://github.com/user-attachments/assets/76afe382-4489-484f-acab-22b903839828" />
 
-### 📋 Modules to Cover
+**Key Takeaways**
+ > An IPv4 address is a logical network address that identifies a particular host and must be properly configured to enable communication.
+ > The IPv4 Address has a network part and a host part which is unique in every network.
+ > A subnet mask is used to identify the network on which the host is connected.
+**Status** Completed 🎊
+  
+### 🔄 Currently Learning
 #### Module 9. IPv4 and Network Segmentation
 - Topics covered are:
   * IPv4 Unicast, Broadcast, and Multicast
   * Types of IPv4 addresses
   * Network segmentation
+**Status** In progress...
+
+### 📋 Modules to Cover
+
 
 #### Module 10. IPv6 Addressing Formats and Rules
 - Topics covered are:
@@ -227,9 +239,9 @@ Welcome to my introduction to networking documentation! This repository tracks m
 - Configure an integrated wireless router and wireless client to connect securely to the internet.✅
 - Explain the importance of standards and protocols in network communications.✅
 - Describe common network media.✅
-- Explain how communication occurs on Ethernet networks.
-- Explain the features of an IP address.
-- Explain how IPv4 addresses are used in network communication and segmentation.
+- Explain how communication occurs on Ethernet networks. ✅
+- Explain the features of an IP address. ✅
+- Explain how IPv4 addresses are used in network communication and segmentation. 
 - Explain features of IPv6 addressing.
 - Configure a DHCP server.
 - Explain how routers connect networks together.
@@ -253,5 +265,8 @@ Welcome to my introduction to networking documentation! This repository tracks m
 [July 14 26]: Finished the module but didn't pass the exam. Shows an area that I need to put in more energy. Next task is to redo this module and build up my understanding of it.
 
 [July 21 26]: Re-did module 7 and passed the module exam together with the Network access checkpoint exam. Really struggled with the module and will have to keep reading to better grasp it. Also realized work is taking so much of my time and energy hence need for better study, work, and rest balance.
+
+[August 13 26] Finished on module 8. This was a fun one since it was practical. My cup of tea. I've also come up with a structure that will help me stay consistent regardless of obligations. Today is done and dusted.
+
 
 ---
